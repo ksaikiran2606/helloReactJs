@@ -1,11 +1,12 @@
 import React from 'react'
 
-const Second = (props) => {
+const Second = () => {
   return (
     <div>
-      <h1>{props.name}</h1>
+      
     </div>
   )
 }
 
 export default Second
+

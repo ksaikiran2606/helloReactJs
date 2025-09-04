@@ -3,15 +3,17 @@ import First from './Props/First'
 import Second from './Props/Second'
 import Third from './Props/Third'
 import Fourth from './Props/Fourth'
+import Counter from './Props/Counter'
 function App() {
-  const [count, setCount] = useState(0)
+  const myObject = {
+    name : "Sai Kiran",
+    Age : 25,
+    Subject : "Props Destructuring",
+  }
 
   return (
     <>
-     <First name = "Anji"/>
-     <Second name = "Sai Kiran"/>
-     <Third name = "B Sai Kiran"/>
-     <Fourth name = "Chandra Shekar"/>
+     <Counter />
     </>
   )
 }
